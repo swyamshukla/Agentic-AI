@@ -1,0 +1,30 @@
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# Unit Test & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local logs & storage
+*.log
+feedback/feedback_log.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
