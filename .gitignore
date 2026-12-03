@@ -27,7 +27,4 @@ feedback/feedback_log.json
 .vscode/
 .idea/
 *.swp
-
-# LangGraph
-Langgraph*
-
+LangGraph-Learning*
