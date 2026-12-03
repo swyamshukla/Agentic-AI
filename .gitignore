@@ -28,3 +28,6 @@ feedback/feedback_log.json
 .idea/
 *.swp
 
+# LangGraph
+Langgraph*
+
